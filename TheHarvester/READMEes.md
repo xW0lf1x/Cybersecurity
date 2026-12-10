@@ -1,127 +1,73 @@
-theHarvester – OSINT & Information Gathering
+theHarvester – OSINT Information Gathering
 
 🇪🇸 Español
 
-1. Descripción
+Descripción
 
-En esta práctica se utiliza theHarvester, una herramienta de OSINT (Open Source Intelligence) diseñada para recopilar información pública relacionada con un dominio o una organización.
+Práctica de reconocimiento y recopilación de información mediante theHarvester, una herramienta OSINT utilizada para obtener información pública sobre dominios y organizaciones.
 
-Permite obtener información como:
+Objetivos
 
-Direcciones de correo electrónico.
+Aprender a utilizar theHarvester.
 
-Subdominios y nombres de host.
+Comprender el funcionamiento del reconocimiento OSINT.
 
-Direcciones IP.
+Recopilar información pública de un dominio.
 
-URLs y otros datos relacionados con el objetivo.
+Identificar correos electrónicos, subdominios y nombres de host.
 
-La herramienta consulta diferentes fuentes públicas para facilitar la fase inicial de reconocimiento en una auditoría de seguridad.
+Analizar los resultados obtenidos.
 
-2. Objetivos
-
-Familiarizarse con la herramienta theHarvester.
-
-Comprender el concepto de OSINT y reconocimiento pasivo.
-
-Recopilar información pública sobre un dominio.
-
-Identificar posibles subdominios y direcciones de correo.
-
-Aprender a guardar y analizar los resultados obtenidos.
-
-3. Entorno y herramientas
-
-Herramienta
-
-Uso
+Herramientas utilizadas
 
 Kali Linux
 
-Sistema operativo de auditoría
-
 theHarvester
-
-Recopilación de información OSINT
 
 Terminal Linux
 
-Ejecución de comandos
+Procedimiento
 
-4. Procedimiento
-
-4.1. Comprobar la instalación
+1. Comprobar la herramienta
 
 theHarvester -h
 
-Muestra la ayuda de la herramienta y sus opciones disponibles.
-
-4.2. Realizar una búsqueda
-
-Ejemplo de consulta utilizando fuentes pasivas:
+2. Realizar una búsqueda
 
 theHarvester -d example.com -b crtsh,certspotter
 
--d: especifica el dominio que se quiere investigar.
-
--b: selecciona las fuentes de información que se van a consultar.
-
-crtsh,certspotter: fuentes relacionadas con registros públicos de certificados.
-
-example.com es un dominio reservado para ejemplos. En una práctica real debe sustituirse por un dominio propio o expresamente autorizado.
-
-4.3. Guardar los resultados
+3. Guardar los resultados
 
 theHarvester -d example.com -b crtsh,certspotter -f informe
 
-La opción -f permite guardar los resultados en archivos de informe, incluyendo formatos JSON, JSONL y XML en las versiones actuales.
+4. Analizar la información recopilada
 
-4.4. Analizar los resultados
+Se revisan los resultados obtenidos para identificar:
 
-Una vez finalizada la búsqueda, se pueden revisar los datos recopilados para identificar:
+Direcciones de correo electrónico.
 
-Correos electrónicos encontrados.
-
-Subdominios asociados al dominio.
+Subdominios.
 
 Nombres de host.
 
-Direcciones IP y otros datos disponibles.
+Direcciones IP.
 
-Fuentes que han proporcionado la información.
+Fuentes públicas consultadas.
 
-5. Resultados
+Resultados
 
-La herramienta permite centralizar información pública procedente de distintas fuentes.
+La práctica permite conocer cómo recopilar y analizar información pública relacionada con un dominio mediante técnicas OSINT.
 
-Los resultados concretos dependen del dominio consultado, las fuentes seleccionadas y la disponibilidad de los proveedores. Una búsqueda sin resultados no significa necesariamente que haya fallado.
+Los resultados dependen del dominio y de las fuentes consultadas.
 
-Resultados obtenidos en mi práctica:
+Conocimientos adquiridos
 
-Dominio analizado: [Añadir dominio autorizado]
+Reconocimiento pasivo.
 
-Fuentes utilizadas: [Añadir fuentes]
+Técnicas OSINT.
 
-Correos electrónicos encontrados: [Añadir resultado]
+Enumeración de subdominios.
 
-Subdominios encontrados: [Añadir resultado]
+Recopilación de información pública.
 
-Otros hallazgos: [Añadir resultado]
-
-6. Conocimientos adquiridos
-
-Uso de herramientas OSINT.
-
-Reconocimiento pasivo de dominios.
-
-Identificación de subdominios y correos electrónicos.
-
-Consulta de fuentes públicas de información.
-
-Interpretación y almacenamiento de resultados.
-
-Uso de herramientas de ciberseguridad en Kali Linux.
-
-7. Uso responsable
-
-Esta práctica se realiza con fines educativos y de aprendizaje. Las consultas deben limitarse a dominios propios o sobre los que exista autorización expresa.
+Uso de herramientas de reconocimiento en Kali Linux.
